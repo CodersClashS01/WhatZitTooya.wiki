@@ -2,7 +2,7 @@ Nun könnt ihr euren Bot das erste mal starten.
 Dazu tippt ihr in die Konsole `python3 main.py`. Wenn ihr die Datei `config.json` nicht vorher schon ausgefüllt habt, werdet ihr über die Konsole durch alle benötigten Einstellungen hindurch geführt. Diese gehen wir hier mal kurz durch:  
   
 **Token** -> Der Bot-Token, den ihr im Discord-Developers-Portal erhaltet.  
-**Präfix** -> Der Präfix, über den der Bot auf Commands reagiert. Ein Standardpräfix ist, den Bot anzupingen.  
+**Präfix** -> Der Prefix, über den der Bot auf Commands reagiert. Ein Standardpräfix ist, den Bot anzupingen.  
 **Owner** -> Der Bot braucht für sensible Commands wie Eval einen Owner. Gib hier bitte deine ID an.  
 **Battleships-Guild-ID** -> Mit dem Bot lässt sich das Spiel "Schiffe versenken" spielen. Was hier wichtig ist: Der Bot wird bei Schiffe versenken jeden Spieler von egal welchem Server auf einen bestimmten Server für Schiffe versenken einladen. Erstelle bitte einen neuen Server, den der Bot hierzu verwenden kann, gib deinem Bot Administrator-Berechtigungen, und kopiere dir die ID dieser Gilde. Gib sie in diesem Feld an.  
 **Postgre-User** -> Der Benutzername deines Benutzeraccounts für PostgreSQL.  
